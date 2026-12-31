@@ -1,0 +1,21 @@
+early / 140 bpm / 8467110 frames  OK
+late / 180 bpm / 6821247 frames  OK
+carousel / 180 bpm / 6821247 frames  OK
+98 mapped clips, 7 cues, 270 rapid switches, 33 loops, 12 section changes
+Max instantaneous gain delta on retarget = 0 / clipped frames = 0
+early / on-off matrix OK / peak -12.85 dBFS
+early / Disco: Jazz off, Jhin on/off, Hyperpop on/off / identical accompaniment after release
+late / on-off matrix OK / peak -12.37 dBFS
+late / Disco: Jazz off, Jhin on/off, Hyperpop on/off / identical accompaniment after release
+carousel / on-off matrix OK / peak -13.37 dBFS
+carousel / Disco: Jazz off, Jhin on/off, Hyperpop on/off / identical accompaniment after release
+98/98 distinct sources reachable via the UI rules. Rendered 19756800 L/R samples for level checks.
+15/15 activation pairs: two audible paths, attack 150 ms, -12 dB plateau, correct reset, 500 ms release, no clipped frames. Seat change does not duck.
+Master RTPC, prepare state, Disco offsets 0/302400/302400, intro, stingers, draft marker and 5s cooldown OK.
+90 distinct CBR MP3 files, 44.1 kHz stereo, gapless decoded lengths and sample seek/reseek OK.
+Rendering & assertions 4.88 s
+waveOut silent device test = 59 queued 10 ms blocks
+UI controls and muted output test OK
+Independent seek test: 1,440 seeks compared against full linear MP3 decoding, 10,989,504 stereo frames, zero differences.
+Detailed table: 267 named events, 467 action references matched against raw HIRC, 1 empty event.
+Offline search: seven tabs, detail, pagination and Chinese lookup tests passed.

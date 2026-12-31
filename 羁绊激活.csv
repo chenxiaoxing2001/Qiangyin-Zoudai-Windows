@@ -1,0 +1,16 @@
+﻿event,eventID,trait,cueWEM,cueGainDB,count,bus,musicGainDB,attackMS,resetAtMS,recoveryMS
+Play_sfx_tft_trait_activate_tft10_punkrock,1283066821,punkrock,711335620,-12.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_country,1290856068,country,437003348,-12.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_classical,1395785205,classical,33689750,-13.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_jazz,1462272285,jazz,121196227,-6.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_edm,2193375378,edm,701608380,-4.0,1,3331305355,-12.0,150,1500,500
+Play_sfx_tft_trait_activate_tft10_emo,2310818923,emo,936767560,-12.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_dj,2393052164,dj,614853117,-8.0,1,3331305355,-12.0,150,1500,500
+Play_sfx_tft_trait_activate_tft10_hyperpop,2394471581,hyperpop,100881206,-12.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_kda,2527942032,kda,541393483,-10.0,1,3331305355,-12.0,150,3000,500
+Play_sfx_tft_trait_activate_tft10_8bit,2725014831,8bit,452047594,-12.0,1,3173667092,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_pentakill,3001028546,pentakill,767768319,-12.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_popband,3524792410,popband,222823431,-10.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_truedamage,3929938693,truedamage,819205140,-11.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_funk,4153654816,funk,260213706,-10.0,1,3331305355,-12.0,150,2000,500
+Play_sfx_tft_trait_activate_tft10_illbeats,4187318662,illbeats,641764396,-9.0,1,3331305355,-12.0,150,2000,500
